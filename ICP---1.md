@@ -1,5 +1,18 @@
 # ICP - 1 Installing Softwares
 
+***
+
+**Name :** Murali Krishna Sai Chukka.
+
+**Class Id :** 9
+
+**Partner Name :** Rupesh Sai Ram Doddala.
+
+**Partner Class Id :** 10
+
+
+***
+
 ### a. GitHub desktop and Gitshell :
 **Github :** Used as online repository and version control for the project.
 
