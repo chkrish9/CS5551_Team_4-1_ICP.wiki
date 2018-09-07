@@ -10,7 +10,15 @@
 
 ## Objective :  
 
-To use multiple API's in a single page application. Here we used  Nutritionix API and IBM Watson API at a time. Nutritionix API to get nutrition information of the entered food item. IBM Watson API to speak the results.
+To use multiple API's in a single page application. Here we used  Nutritionix API and IBM Watson API at the same time. Nutritionix API to get nutrition information of the entered food item. IBM Watson API to speak the results.
+
+## Demo : 
+
+https://www.youtube.com/watch?v=reMJ1Z7Rlzw
+
+## Source code : 
+
+https://github.com/chkrish9/CS5551_Team_4-1_ICP/tree/master/ICP-3/code
 
 ## Screenshots :
 
