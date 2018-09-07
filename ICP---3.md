@@ -38,7 +38,7 @@ To use multiple API's in a single page application. Here we used  Nutritionix AP
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-3/documentation/Tablet-screen-2.PNG "Tablet Home page with result")
 
-##Code Explanation :
+## Code Explanation :
 
 **Html code :**
 
