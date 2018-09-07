@@ -1,4 +1,4 @@
-##ICP - 2 Display Nutrition info using AngularJs, Nutritionix API, IBM Watson API and Twiter bootstrap.
+## ICP - 2 Display Nutrition info using AngularJs, Nutritionix API, IBM Watson API and Twiter bootstrap.
 
 **Name :** Murali Krishna Sai Chukka.
 
@@ -8,11 +8,11 @@
 
 **Partner Class Id :** 10
 
-###Objective :  
+### Objective :  
 
 To use multiple API's in a single page application. Here we used  Nutritionix API and IBM Watson API at a time. Nutritionix API to get nutrition information of the entered food item. IBM Watson API to speak the results.
 
-###Screenshots :
+### Screenshots :
 
 **1. Initial page**
 
