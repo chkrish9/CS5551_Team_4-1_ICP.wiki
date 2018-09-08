@@ -69,5 +69,5 @@ In the above HTML, Create a Header with class "display-4" and then I created the
 
 ***
 
-<h3 align="center">Thank you</h3>  
+<h2 align="center">Thank you</h2>  
 
