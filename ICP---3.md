@@ -65,7 +65,7 @@ In the above js code, I make a http.get request to Nutritionix API and get the r
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-3/documentation/html-code-block.PNG "HTML Code")
 
-In the above HTML, Create a Header with class "display-4" and then I created the inputgroup (Combining Input and Button) and name the button as Speak. On click of the button I'm calling  getNutritionInfo() method. In the below, I'm displaying the results of serving and calories info of the food item entered. At the same time the audio will play.
+In the above HTML, Create a Header with class "display-4" and then I created the inputgroup (Combining Input and Button) and name the button as Speak. On click of the button I'm calling  **getNutritionInfo()** method. In the below, I'm displaying the results of serving and calories info of the food item entered. At the same time the audio will play.
 
 ***
 
