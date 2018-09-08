@@ -8,9 +8,15 @@
 
 **Partner Class Id :** 10
 
+**Partner Wiki URL :** https://github.com/RupeshDoddala/CS5551_4-1_ICP/wiki/ICP_3_Mashupsite
+
 ## Objective :  
 
 To use multiple API's in a single page application. Here we used  Nutritionix API and IBM Watson API at the same time. Nutritionix API to get nutrition information of the entered food item. IBM Watson API to speak the results.
+
+## Approach : 
+
+As we are doing single page application using Angular JS, we need a controller. I created Report controller which will contain one methods getNutritionInfo() which will make a get call to Nutritionix API and get the Nutrition info. Once we get the nutrition info I format the out and update the source to audio tag. Then I play the audio. 
 
 ## Demo : 
 
@@ -48,10 +54,20 @@ https://github.com/chkrish9/CS5551_Team_4-1_ICP/tree/master/ICP-3/code
 
 ## Code Explanation :
 
+**Js code :**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-3/documentation/js-code-block.PNG "Js Code")
+
+In the above js code, I make a http.get request to Nutritionix API and get the response. Once we got the response I fetch the **"nf_serving_weight_grams"** and **"nf_calories"**. Then I format a string with two properties, after that I updated the source of the audio tag and play the audio. 
+ 
+
 **Html code :**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-3/documentation/html-code-block.PNG "HTML Code")
 
-**Js code :**
+In the above HTML, Create a Header with class "display-4" and then I created the inputgroup (Combining Input and Button) and name the button as Speak. On click of the button I'm calling  getNutritionInfo() method. In the below, I'm displaying the results of serving and calories info of the food item entered. At the same time the audio will play.
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-3/documentation/js-code-block.PNG "Js Code")
+***
+
+### Thank you  
+
