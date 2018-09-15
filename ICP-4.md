@@ -120,7 +120,7 @@ In Translate Activity Design, I placed a TextView on the top to display the head
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-4/documentation/code/2.Translate_Code_Js_1.PNG "Translate Activty")
 
-the onCreate method is used to initialize the initial setting. In this method, I set up the layout and toolbar. After that, I load the languages by calling loadLangList() method. Then, I got the keys from lang map and convert them to the list to load the items in the ArrayAdapter. This ArrayAdapter I passed to the spinner.
+The onCreate method is used to initialize the initial setting. In this method, I set up the layout and toolbar. After that, I load the languages by calling loadLangList() method. Then, I got the keys from lang map and convert them to the list to load the items in the ArrayAdapter. This ArrayAdapter I passed to the spinner.
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-4/documentation/code/2.Translate_Code_Js.PNG "Translate Activty")
 
@@ -128,7 +128,7 @@ In the translate method, I got the controls and get the user entered values from
 
 ## Conclusion:
 
-In this ICP, I learned about Android flow, different layout in Android and how to call the explicit intent from one activity. I also learned how to make API request.
+In this ICP, I learned about Android flow, different layout in Android and how to call explicit intent from one activity. I also learned how to make an API request from Activity.
 
 ***
 
