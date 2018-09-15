@@ -19,7 +19,7 @@
 
 ## Demo : 
 
-https://www.youtube.com/watch?v=reMJ1Z7Rlzw
+https://youtu.be/75bszRedmHo
 
 ## Source code : 
 
