@@ -42,7 +42,7 @@ The explicit intent is used to communicate between two activities in an app.
 
 ### 3. Do the android apps have main()? Justify your answer in either case.
 
- In Android apps, we have the main activity which will launch when the app starts. We will define an activity as Main activity by specifying  <action android:name="android.intent.action.MAIN"/> in **AndroidManifest.xml**. 
+ In Android apps, we have the main activity which will launch when the app starts. We will define an activity as Main activity by specifying  ```<action android:name="android.intent.action.MAIN"/> ``` in **AndroidManifest.xml**. 
 
 ## Objective :  
 
