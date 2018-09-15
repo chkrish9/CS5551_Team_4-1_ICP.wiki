@@ -24,7 +24,7 @@ Framed Layout is also single directional but this will travel in the z-axis. In 
 
 **Relative Layout:**
 
-Relative Layout is two directional. A control is placed based on that the other controls are placed. The control can be placed in any direction (Left, Right, Top and Bottom).
+Relative Layout is two directional. A control is placed based on the other control. The control can be placed in any direction (Left, Right, Top and Bottom).
 
 **Constrained Layout:**
 
@@ -42,7 +42,7 @@ The explicit intent is used to communicate between two activities in an app.
 
 ### 3. Do the android apps have main()? Justify your answer in either case.
 
- In Android apps, we have the main activity which will launch when the app starts. We will define an activity as Main activity by specifying  **<action android:name="android.intent.action.MAIN" />** in **AndroidManifest.xml**. 
+ In Android apps, we have the main activity which will launch when the app starts. We will define an activity as Main activity by specifying  **<action android:name="android.intent.action.MAIN"/>** in **AndroidManifest.xml**. 
 
 ## Objective :  
 
