@@ -100,6 +100,40 @@ https://github.com/chkrish9/CS5551_Team_4-1_ICP/tree/master/ICP-4/code
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-4/documentation/screenshots/Screen-8.png "Translate page with translated text in the Chinese language")
 
+## Code Explanation:
 
+**1. Login Activity:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-4/documentation/code/1.Login_code_Activity_Xml.PNG "Login Activty")
+
+In Login Activity Design, I used relative layout. I placed the ImageView tag in the top to display the logo of the app. Next, I placed a TextView to display the header Login. After that, I placed two TextViews(Username label and other to display an error message) and one EditText controls(to take input from the user). I repeat the same thing for a password. After that, I placed the Login button.
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-4/documentation/code/1.Login_code_Js.PNG "Login Activty") 
+
+In the Login Activity class, I kept a method called login which will call when the user clicks on the login button. In the Login method, I declared the controls then I took the values from the controls. Before validating the username and password I cleared both the error messages for username and password. After that, I validated the username and password whether there are empty or not. Then, I validate the username and password if the username and password are valid then I redirect to Translate page else displaying the error message.
+
+**2. Translate Activity:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-4/documentation/code/2.Translate%20Act_Activity_Design.PNG "Translate Activty")
+
+In Translate Activity Design, I placed a TextView on the top to display the header. After that, I placed TextView and EditText for user input. Then, I placed a spinner which will load the languages list during runtime. After that placed two more TextView which visibility is set to gone. This TextView will visible when we got the response from the API. Then, I placed two buttons, One to call translate API and other for logout.
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-4/documentation/code/2.Translate_Code_Js_1.PNG "Translate Activty")
+
+the onCreate method is used to initialize the initial setting. In this method, I set up the layout and toolbar. After that, I load the languages by calling loadLangList() method. Then, I got the keys from lang map and convert them to the list to load the items in the ArrayAdapter. This ArrayAdapter I passed to the spinner.
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-4/documentation/code/2.Translate_Code_Js.PNG "Translate Activty")
+
+In the translate method, I got the controls and get the user entered values from that controls. Then I formatted the API URL with respective inputs (Selected language and input text) and make a call to Yandex API. Once I got the response, I convert the response to the JSON object. Then I get the text array. I set the visibility of the TextView to visible and then I displayed the result.
+
+## Conclusion:
+
+In this ICP, I learned about Android flow, different layout in Android and how to call the explicit intent from one activity. I also learned how to make API request.
+
+***
+
+<h2 align="center">Thank you</h2>  
+
+ 
 
 
