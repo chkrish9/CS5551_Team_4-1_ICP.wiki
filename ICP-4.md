@@ -8,7 +8,7 @@
 
 **Partner Class Id :** 10
 
-**Partner Wiki URL :** https://github.com/RupeshDoddala/CS5551_4-1_ICP/wiki/ICP_3_Mashupsite
+**Partner Wiki URL :** https://github.com/RupeshDoddala/CS5551_4-1_ICP/wiki/ICP_4_Translateapp
 
 ## Objective :  
 
