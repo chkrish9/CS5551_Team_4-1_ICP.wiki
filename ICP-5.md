@@ -1,6 +1,6 @@
 # ICP - 5  Design an Android App to display the user’s current location with a marker on the map along with coordinate details (lat, lng)
 
-** Name:** Murali Krishna Sai Chukka.
+**Name:** Murali Krishna Sai Chukka.
 
 **Class Id:** 9
 
