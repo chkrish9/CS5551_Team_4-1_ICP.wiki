@@ -24,7 +24,7 @@ Create one main activity, on the load of the activity check the location permiss
        
 ## Demo : 
 
-https://youtu.be/75bszRedmHo
+https://youtu.be/Ed7Q1jXoiQE
 
 ## Source code : 
 
