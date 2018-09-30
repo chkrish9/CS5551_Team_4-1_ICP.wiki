@@ -56,3 +56,23 @@ https://github.com/chkrish9/CS5551_Team_4-1_ICP/tree/master/ICP-6
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/code-4.PNG "")
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/code-5.PNG "")
+
+## Build Android app : 
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/1.RunIonic.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/2.IonicBuild.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/3.IonicAddPlatform.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/4.IonicRunAndoid.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/5.IonicApkProdBuild.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/6.UnsignedApk.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/7.keytool.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/8.SignTheApk.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/9.Findthezipalign.PNG "")
