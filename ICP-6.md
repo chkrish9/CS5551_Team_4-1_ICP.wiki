@@ -45,3 +45,14 @@ https://github.com/chkrish9/CS5551_Team_4-1_ICP/tree/master/ICP-6
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/3.Home.jpeg "")
 
+## Code Explanation:
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/code-1.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/code-2.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/code-3.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/code-4.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/code-5.PNG "")
