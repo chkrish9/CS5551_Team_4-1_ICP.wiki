@@ -76,3 +76,5 @@ https://github.com/chkrish9/CS5551_Team_4-1_ICP/tree/master/ICP-6
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/8.SignTheApk.PNG "")
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/9.Findthezipalign.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/10.ZipTheApk.PNG "")
