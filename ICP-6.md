@@ -1,0 +1,47 @@
+# ICP - 6  Design login, register and home pages using ionic.
+
+**Name:** Murali Krishna Sai Chukka.
+
+**Class Id:** 9
+
+**Partner Name :** Rupesh Sai Ram Doddala.
+
+**Partner Class Id:** 10
+
+## Objective :  
+
+To design login, register and home pages using ionic.
+
+## Approach : 
+
+Create one login, register, and home pages and using localstorage to store the data.
+## Modules : 
+
+1. Login.
+
+2. Register.
+
+3. Home
+       
+## Demo : 
+
+https://youtu.be/f7GayqGLWTg
+
+## Source code : 
+
+https://github.com/chkrish9/CS5551_Team_4-1_ICP/tree/master/ICP-6
+
+## Screenshots :
+
+**1. Login Page:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/1.Login.jpeg "")
+
+**2. Register Page:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/2.Register.jpeg "")
+
+**3. Home Page:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_ICP/blob/master/ICP-6/documentation/3.Home.jpeg "")
+
